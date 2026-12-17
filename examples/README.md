@@ -12,7 +12,7 @@
 | [cpu_jsonl](cpu_jsonl/example.py) | CPU とスレッド数を割り当て、JSONL を並列処理して進捗を残す | 構文の確認と単体テストのみ（実機では未確認） |
 | [entrez_retry](entrez_retry/example.py) | Entrez の照会回数を共有し、待ち時間と再試行を記録する | 構文の確認と単体テストのみ（実機では未確認） |
 | [likelihood_scoring](likelihood_scoring/example.py) | HF の因果言語モデルで対数尤度を計算し、OOM 時に batch を縮める | 構文の確認と単体テストのみ（実機では未確認） |
-| [llm_batch_generation](llm_batch_generation/example.py) | vLLM でまとめて生成し、形式・終了理由・速度を記録する | 構文の確認と単体テストのみ（実機では未確認） |
+| [llm_batch_generation](llm_batch_generation/example.py) | vLLM の非同期生成で回答ごとに保存する。一括生成にも対応 | 構文の確認と単体テストのみ（実機では未確認） |
 | [minhash_dedup](minhash_dedup/example.py) | 同じ Slurm array 分担内で MinHash による重複候補を探す | 構文の確認と単体テストのみ（実機では未確認） |
 | [paired_bootstrap](paired_bootstrap/example.py) | 対応のある差の信頼区間を算出し、図にする | 構文の確認と単体テストのみ（実機では未確認） |
 | [pubmed_stream](pubmed_stream/example.py) | PubMed XML を順に読み、更新と削除を PMID ごとに反映する | 構文の確認と単体テストのみ（実機では未確認） |
