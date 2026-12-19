@@ -4,3 +4,8 @@ logs/
 
 # Local Claude backup snapshots
 .claude/backups/
+
+# Local environment files may hold credentials; never track them.
+.env
+.env.*
+!.env.example
